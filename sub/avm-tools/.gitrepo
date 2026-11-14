@@ -1,0 +1,7 @@
+[subrepo]
+  cmdver = 0.4.9
+  commit = 76d517858ee3b1951745628a6238a1aac7383e09
+  method = merge
+	parent = a33903ee33723e5f2a2afc194cd2a07a8420eeb8
+  branch = master
+  remote = https://github.com/esquilo-azul/avm-tools.git
