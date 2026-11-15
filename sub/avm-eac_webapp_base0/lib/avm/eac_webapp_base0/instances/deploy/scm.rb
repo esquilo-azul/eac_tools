@@ -9,7 +9,9 @@ module Avm
           DEFAULT_REMOTE_READ = true
           DEFAULT_REMOTE_WRITE = true
 
-          def commit_reference_uncached
+          enable_memoized
+
+          memoize def commit_reference
             git_fetch
             r = git.rev_parse(git_reference_found)
             return r if r
@@ -17,7 +19,12 @@ module Avm
             raise ::Avm::Result::Error, "No commit SHA1 found for \"#{git_reference_found}\""
           end
 
-          def git_fetch_uncached
+          # @return [EacGit::Local]
+          memoize def git
+            scm.git_repo
+          end
+
+          memoize def git_fetch
             return unless remote_read?
 
             infom "Fetching remote \"#{git_remote_name}\" from \"#{git_repository_path}\"..."
@@ -28,7 +35,7 @@ module Avm
             options[OPTION_REFERENCE] || DEFAULT_REFERENCE
           end
 
-          def git_reference_found_uncached
+          memoize def git_reference_found
             %w[git_reference instance_branch master_branch].map { |b| send(b) }.find(&:present?) ||
               raise(
                 ::Avm::Result::Error,
@@ -36,7 +43,7 @@ module Avm
               )
           end
 
-          def git_remote_hashs_uncached
+          memoize def git_remote_hashs
             return {} unless remote_read?
 
             git.remote(git_remote_name).ls.hashes
@@ -48,11 +55,6 @@ module Avm
 
           def git_repository_path
             instance.source_instance.read_entry(::Avm::Instances::EntryKeys::INSTALL_PATH)
-          end
-
-          # @return [EacGit::Local]
-          def git_uncached
-            scm.git_repo
           end
 
           def instance_branch
