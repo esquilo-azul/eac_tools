@@ -5,7 +5,7 @@ module Avm
     module Instances
       class Install < ::Avm::EacRailsBase1::Instances::Install
         APPENDED_JOBS = %w[bundle_install assert_database database_migrate compile_assets
-                           restart_tasks_scheduler touch_restart_file].freeze
+                           touch_restart_file].freeze
         JOBS = (::Avm::EacRailsBase1::Instances::Install::JOBS + APPENDED_JOBS).freeze
 
         define_callbacks(*APPENDED_JOBS)
@@ -28,11 +28,6 @@ module Avm
         def database_migrate
           infom 'Running database migrations...'
           instance.rake('db:migrate').system!
-        end
-
-        def restart_tasks_scheduler
-          infom 'Restarting Tasks Scheduler\'s daemon...'
-          instance.bundle('exec', 'tasks_scheduler', 'restart').system!
         end
 
         def touch_restart_file
