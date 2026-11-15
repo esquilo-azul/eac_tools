@@ -19,7 +19,7 @@ module Avm
 
         # @return [Avm::Result]
         def perform
-          run
+          instance.on_disabled_processes { run }
         end
 
         def setup_files_units
