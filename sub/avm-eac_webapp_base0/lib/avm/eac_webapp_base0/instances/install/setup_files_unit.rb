@@ -3,13 +3,13 @@
 module Avm
   module EacWebappBase0
     module Instances
-      class Deploy
+      class Install
         class SetupFilesUnit < ::SimpleDelegator
           enable_method_class
           attr_reader :data_key, :fs_path_subpath
 
-          def initialize(deploy, data_key, fs_path_subpath)
-            super(deploy)
+          def initialize(install, data_key, fs_path_subpath)
+            super(install)
             @data_key = data_key
             @fs_path_subpath = fs_path_subpath
           end

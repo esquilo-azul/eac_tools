@@ -11,8 +11,8 @@ module Avm
         DEFAULT_REFERENCE = 'HEAD'
 
         REQUEST_TEST_JOB = 'request_test'
-        JOBS = (%w[create_build_dir build write_on_target setup_files_units] +
-                [REQUEST_TEST_JOB] + %w[assert_instance_branch]).freeze
+        JOBS = (%w[create_build_dir build install] + [REQUEST_TEST_JOB] +
+                %w[assert_instance_branch]).freeze
 
         include ::Avm::Entries::Jobs::Base
 
@@ -38,11 +38,6 @@ module Avm
           infov 'Appended directories', appended_directories
         end
 
-        def setup_files_units
-          instance.data_package.units.values.map(&:installation_files_data).select(&:present?) # rubocop:disable Rails/CompactBlank
-            .each { |unit_install| setup_files_unit(unit_install.key, unit_install.subpath) }
-        end
-
         def assert_instance_branch
           return unless remote_write?
 
@@ -58,6 +53,18 @@ module Avm
         end
 
         protected
+
+        # @return [void]
+        # @raise [Avm::Result::Error]
+        def install
+          result = install_class.new(instance).package_directory_set(build_dir).perform
+          raise ::Avm::Result::Error, result.to_s if result.error?
+        end
+
+        # @return [Class<Avm::EacWebappBase0::Instances::Install>]
+        def install_class
+          ::Avm::EacWebappBase0::Instances::Install
+        end
 
         def jobs
           r = super
