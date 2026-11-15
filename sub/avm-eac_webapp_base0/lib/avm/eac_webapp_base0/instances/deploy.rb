@@ -12,8 +12,8 @@ module Avm
 
         REQUEST_TEST_JOB = 'request_test'
         JOBS = (%w[create_build_dir create_source_dir build_content append_instance_content
-                   write_on_target setup_files_units assert_instance_branch] +
-                [REQUEST_TEST_JOB]).freeze
+                   write_on_target setup_files_units] + [REQUEST_TEST_JOB] +
+                %w[assert_instance_branch]).freeze
 
         include ::Avm::Entries::Jobs::Base
 
