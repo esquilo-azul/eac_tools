@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/esquilo-azul/avm-eac_rails_base0.git
+	branch = master
+	commit = 060db0a45824b3e4721506df5cabd3ff7b68d5a9
+	parent = 42cb165a8c17ec0a68ad847c94077d7f310a8eea
+	method = merge
+	cmdver = 0.4.9
