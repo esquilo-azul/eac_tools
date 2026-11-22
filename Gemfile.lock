@@ -24,13 +24,6 @@ PATH
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
 
 PATH
-  remote: sub/avm-eac_rails_base0
-  specs:
-    avm-eac_rails_base0 (0.11.4)
-      avm-eac_rails_base1 (~> 0.12, >= 0.12.1)
-      eac_ruby_utils (~> 0.136)
-
-PATH
   remote: sub/avm-eac_rails_base1
   specs:
     avm-eac_rails_base1 (0.13.0)
@@ -133,6 +126,9 @@ GEM
     avm-eac_python_base0 (0.2.2)
       avm-eac_generic_base0 (~> 0.12, >= 0.12.1)
       eac_ruby_utils (~> 0.119, >= 0.119.2)
+    avm-eac_rails_base0 (0.11.4)
+      avm-eac_rails_base1 (~> 0.12, >= 0.12.1)
+      eac_ruby_utils (~> 0.136)
     avm-eac_redmine_plugin_base0 (0.6.1)
       avm-eac_ruby_base1 (~> 0.45)
       eac_ruby_base1 (~> 0.1, >= 0.1.1)
@@ -369,7 +365,6 @@ PLATFORMS
   x86_64-linux-gnu
 
 DEPENDENCIES
-  avm-eac_rails_base0!
   avm-eac_rails_base1!
   avm-eac_redmine_base0!
   avm-eac_webapp_base0!
