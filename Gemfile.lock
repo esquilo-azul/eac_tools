@@ -37,7 +37,7 @@ PATH
 PATH
   remote: sub/avm-eac_latex_base0
   specs:
-    avm-eac_latex_base0 (0.3.3)
+    avm-eac_latex_base0 (0.3.4)
       avm (~> 0.103)
       avm-eac_webapp_base0 (~> 0.23)
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
