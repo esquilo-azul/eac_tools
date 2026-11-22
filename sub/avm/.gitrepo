@@ -1,7 +1,0 @@
-[subrepo]
-  cmdver = 0.4.9
-  commit = 5ea31e1cbb2420e077f792fa8523a4694f757186
-  method = merge
-	parent = ebc3ddd9487968ac8c91cba80e99bcf0532534d2
-  branch = master
-  remote = https://github.com/esquilo-azul/avm.git
