@@ -2,7 +2,7 @@ PATH
   remote: .
   specs:
     eac_tools (0.126.3)
-      avm (~> 0.103)
+      avm (~> 0.104)
       avm-eac_asciidoctor_base0 (~> 0.29)
       avm-eac_generic_base0 (~> 0.16, >= 0.16.1)
       avm-eac_github_base0 (~> 0.4, >= 0.4.1)
@@ -20,7 +20,7 @@ PATH
       avm-eac_webapp_base0 (~> 0.23)
       avm-eac_wordpress_base0 (~> 0.3, >= 0.3.2)
       avm-git (~> 0.24)
-      avm-tools (~> 0.164, >= 0.164.1)
+      avm-tools (~> 0.165)
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
 
 PATH
