@@ -1,7 +1,0 @@
-[subrepo]
-  cmdver = 0.4.9
-  commit = 09f0fbaecc316d6005d1096aaf2c484ebb18a0b9
-  method = merge
-	parent = f75b8146e51e817daad74be0eba2f321071d105b
-  branch = master
-  remote = https://github.com/esquilo-azul/avm-eac_latex_base0.git
