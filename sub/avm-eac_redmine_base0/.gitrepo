@@ -1,7 +1,0 @@
-[subrepo]
-  cmdver = 0.4.9
-  commit = 71e89a80348445d3a78bad902e3106af1bb960a0
-  method = merge
-	parent = 173f5630ade5f4eb8851fb08ff29e34b6a2b0d42
-  branch = master
-  remote = https://github.com/esquilo-azul/avm-eac_redmine_base0.git
