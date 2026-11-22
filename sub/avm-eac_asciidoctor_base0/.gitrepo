@@ -1,7 +1,0 @@
-[subrepo]
-  cmdver = 0.4.9
-  commit = b0ba54a0201973a3c0b82cd45128b4fc46c1ffcf
-  method = merge
-	parent = dcaf7157296e6a51608393a2d4ec2dfa72e97a1f
-  branch = master
-  remote = https://github.com/esquilo-azul/avm-eac_asciidoctor_base0.git
