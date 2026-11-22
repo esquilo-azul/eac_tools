@@ -1,7 +1,0 @@
-[subrepo]
-  cmdver = 0.4.9
-  commit = 2dfaf8d2d6cf8778e49cea5af28e9e8662f06024
-  method = merge
-	parent = 37ec9ecd688eacdf7b6c6c06be65cca5153e35c4
-  branch = master
-  remote = https://github.com/esquilo-azul/avm-eac_rails_base1.git
