@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/esquilo-azul/avm-git.git
+	branch = master
+	commit = 30359dcb869b9c2220fc3949d2ff6a8dbcde4fe8
+	parent = 25d928d0c198ebd5e42441950cecebec3a4fbaf0
+	method = merge
+	cmdver = 0.4.9
