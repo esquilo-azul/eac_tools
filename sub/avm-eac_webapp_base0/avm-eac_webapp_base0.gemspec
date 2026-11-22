@@ -21,5 +21,5 @@ Gem::Specification.new do |s|
   s.add_dependency 'eac_ruby_utils', '~> 0.136'
   s.add_dependency 'htmlbeautifier', '~> 1.4', '>= 1.4.3'
 
-  s.add_development_dependency 'eac_ruby_gem_support', '~> 0.15'
+  s.add_development_dependency 'eac_ruby_gem_support', '~> 0.16'
 end
