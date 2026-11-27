@@ -40,7 +40,7 @@ PATH
   specs:
     eac_ruby_utils (0.136.0)
       activesupport (>= 6.1.7.10)
-      addressable (~> 2.9)
+      addressable (~> 2.10)
       bundler
       json (< 3)
       memoized (~> 1.1, >= 1.1.3)
