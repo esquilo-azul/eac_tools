@@ -30,6 +30,18 @@ module Avm
           ::Avm::Git::Scms::Git::Interval.new(self, from, to)
         end
 
+        # @param sub_path [Pathname]
+        # @param application [Avm::Applications::Base]
+        # @param branch [String, nil]
+        # @return [void]
+        def sub_add(sub_path, application, branch = nil)
+          git_repo.command(
+            'subrepo', 'clone', *branch.if_present([]) { |v| ['--branch', v] },
+            application.scm.git_https_url.to_s,
+            path.join(sub_path).relative_path_from(git_repo.root_path).to_path
+          ).execute!
+        end
+
         # @return [Enumerable<Avm::Git::Scms::GitSubrepo>]
         def subs
           git_repo.subrepos.map do |subrepo|
