@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/esquilo-azul/avm-eac_ruby_base1.git
+	branch = master
+	commit = 59449767f3b30bca644c0ff6b2d0087af58974da
+	parent = 9a37d55bae4c30d03e9b84cb1031e8b482ab7688
+	method = merge
+	cmdver = 0.4.9
