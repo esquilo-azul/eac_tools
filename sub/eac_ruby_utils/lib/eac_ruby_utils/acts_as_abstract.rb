@@ -93,7 +93,7 @@ module EacRubyUtils
       def raise_abstract_method(method_name, arguments = [])
         raise ::EacRubyUtils::UnimplementedMethodError,
               "Abstract method #{method_name}(#{arguments.join(', ')}) hit in " \
-              "#{self}\" (Class: #{self.class})"
+              "#{::Object.instance_method(:to_s).bind_call(self)}"
       end
     end
   end

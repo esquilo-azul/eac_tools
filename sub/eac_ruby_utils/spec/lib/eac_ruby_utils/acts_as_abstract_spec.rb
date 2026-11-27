@@ -88,4 +88,27 @@ RSpec.describe(EacRubyUtils::ActsAsAbstract) do
   }.each do |test_target, instances_hash|
     specs_for_target(test_target, instances_hash)
   end
+
+  describe '#raise_abstract_method' do
+    {
+      'when instance "#to_s" calls an abstract method' => proc do
+        def to_s
+          method1
+        end
+      end,
+      'when class ".to_s" raises an error' => proc do
+        def self.to_s
+          raise 'class to_s'
+        end
+      end
+    }.each do |context_name, class_body|
+      context context_name do
+        let(:instance) { Class.new(base_class, &class_body).new }
+
+        it do
+          expect { instance.method1 }.to raise_error(EacRubyUtils::UnimplementedMethodError)
+        end
+      end
+    end
+  end
 end
