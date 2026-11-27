@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/esquilo-azul/avm-eac_redmine_base0.git
+	branch = master
+	commit = 30584b57f1348cb99324a218df341bb18336ebfe
+	parent = 67ee52f734e94b2a51b25e933127d87390960f40
+	method = merge
+	cmdver = 0.4.9
