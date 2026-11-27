@@ -18,7 +18,7 @@ module Avm
         # @param file [Pathname]
         # @return [Boolean]
         def match?(file)
-          ::Avm::EacGenericBase0::FileFormats::Base::Match.new(self, file).result || !file.exist?
+          ::Avm::EacGenericBase0::FileFormats::Base::Match.new(self, file).result
         end
 
         def file_apply(file)
