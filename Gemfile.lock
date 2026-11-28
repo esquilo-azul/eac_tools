@@ -37,7 +37,7 @@ PATH
   remote: sub/avm-tools
   specs:
     avm-tools (0.165.0)
-      avm (~> 0.103)
+      avm (~> 0.107)
       eac_ruby_base0 (~> 0.22)
 
 PATH
