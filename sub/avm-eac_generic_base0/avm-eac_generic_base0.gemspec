@@ -14,8 +14,8 @@ Gem::Specification.new do |s|
 
   s.required_ruby_version = '>= 3.2' # rubocop:disable Gemspec/RequiredRubyVersion
 
-  s.add_dependency 'avm', '~> 0.103'
-  s.add_dependency 'eac_ruby_utils', '~> 0.134'
+  s.add_dependency 'avm', '~> 0.105', '>= 0.105.1'
+  s.add_dependency 'eac_ruby_utils', '~> 0.136', '>= 0.136.1'
 
-  s.add_development_dependency 'eac_ruby_gem_support', '~> 0.15'
+  s.add_development_dependency 'eac_ruby_gem_support', '~> 0.16'
 end
