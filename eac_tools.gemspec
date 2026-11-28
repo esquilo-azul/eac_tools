@@ -18,7 +18,7 @@ Gem::Specification.new do |s|
 
   s.required_ruby_version = '>= 3.2' # rubocop:disable Gemspec/RequiredRubyVersion
 
-  s.add_dependency 'avm', '~> 0.105', '>= 0.105.1'
+  s.add_dependency 'avm', '~> 0.106'
   s.add_dependency 'avm-eac_asciidoctor_base0', '~> 0.29', '>= 0.29.1'
   s.add_dependency 'avm-eac_generic_base0', '~> 0.16', '>= 0.16.2'
   s.add_dependency 'avm-eac_github_base0', '~> 0.4', '>= 0.4.1'
@@ -29,7 +29,7 @@ Gem::Specification.new do |s|
   s.add_dependency 'avm-eac_python_base0', '~> 0.2', '>= 0.2.2'
   s.add_dependency 'avm-eac_rails_base0', '~> 0.11', '>= 0.11.4'
   s.add_dependency 'avm-eac_rails_base1', '~> 0.13'
-  s.add_dependency 'avm-eac_redmine_base0', '~> 0.29', '>= 0.29.1'
+  s.add_dependency 'avm-eac_redmine_base0', '~> 0.30'
   s.add_dependency 'avm-eac_redmine_plugin_base0', '~> 0.6', '>= 0.6.1'
   s.add_dependency 'avm-eac_ruby_base0', '~> 0.3', '>= 0.3.1'
   s.add_dependency 'avm-eac_ruby_base1', '~> 0.45', '>= 0.45.3'
