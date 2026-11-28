@@ -31,6 +31,7 @@ PATH
       avm-eac_generic_base0 (~> 0.16, >= 0.16.2)
       avm-eac_rails_base1 (~> 0.13)
       avm-eac_ubuntu_base0 (~> 0.7, >= 0.7.2)
+      avm-git (~> 0.24)
       eac_fs (~> 0.20, >= 0.20.3)
       eac_rest (~> 0.14)
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
