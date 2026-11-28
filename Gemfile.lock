@@ -27,9 +27,9 @@ PATH
   remote: sub/avm-git
   specs:
     avm-git (0.24.0)
-      avm (~> 0.103)
+      avm (~> 0.106)
       eac_git (~> 0.22, >= 0.22.1)
-      eac_ruby_utils (~> 0.136)
+      eac_ruby_utils (~> 0.136, >= 0.136.1)
       filesize (~> 0.2)
       git (~> 1.19, >= 1.19.1)
 
