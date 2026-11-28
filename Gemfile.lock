@@ -2,9 +2,9 @@ PATH
   remote: .
   specs:
     eac_tools (0.129.0)
-      avm (~> 0.105)
+      avm (~> 0.105, >= 0.105.1)
       avm-eac_asciidoctor_base0 (~> 0.29, >= 0.29.1)
-      avm-eac_generic_base0 (~> 0.16, >= 0.16.1)
+      avm-eac_generic_base0 (~> 0.16, >= 0.16.2)
       avm-eac_github_base0 (~> 0.4, >= 0.4.1)
       avm-eac_gitlab_base0 (~> 0.6)
       avm-eac_latex_base0 (~> 0.3, >= 0.3.4)
@@ -16,7 +16,7 @@ PATH
       avm-eac_redmine_base0 (~> 0.29, >= 0.29.1)
       avm-eac_redmine_plugin_base0 (~> 0.6, >= 0.6.1)
       avm-eac_ruby_base0 (~> 0.3, >= 0.3.1)
-      avm-eac_ruby_base1 (~> 0.45, >= 0.45.2)
+      avm-eac_ruby_base1 (~> 0.45, >= 0.45.3)
       avm-eac_webapp_base0 (~> 0.24)
       avm-eac_wordpress_base0 (~> 0.3, >= 0.3.2)
       avm-git (~> 0.24)
