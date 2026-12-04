@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    eac_tools (0.130.0)
+    eac_tools (0.131.0)
       avm (~> 0.107)
       avm-eac_asciidoctor_base0 (~> 0.29, >= 0.29.1)
       avm-eac_generic_base0 (~> 0.16, >= 0.16.2)
