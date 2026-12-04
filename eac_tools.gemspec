@@ -32,7 +32,7 @@ Gem::Specification.new do |s|
   s.add_dependency 'avm-eac_redmine_base0', '~> 0.30'
   s.add_dependency 'avm-eac_redmine_plugin_base0', '~> 0.6', '>= 0.6.1'
   s.add_dependency 'avm-eac_ruby_base0', '~> 0.3', '>= 0.3.1'
-  s.add_dependency 'avm-eac_ruby_base1', '~> 0.45', '>= 0.45.3'
+  s.add_dependency 'avm-eac_ruby_base1', '~> 0.46'
   s.add_dependency 'avm-eac_webapp_base0', '~> 0.24'
   s.add_dependency 'avm-eac_wordpress_base0', '~> 0.3', '>= 0.3.2'
   s.add_dependency 'avm-git', '~> 0.25'

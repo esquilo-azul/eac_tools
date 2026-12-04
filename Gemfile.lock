@@ -16,7 +16,7 @@ PATH
       avm-eac_redmine_base0 (~> 0.30)
       avm-eac_redmine_plugin_base0 (~> 0.6, >= 0.6.1)
       avm-eac_ruby_base0 (~> 0.3, >= 0.3.1)
-      avm-eac_ruby_base1 (~> 0.45, >= 0.45.3)
+      avm-eac_ruby_base1 (~> 0.46)
       avm-eac_webapp_base0 (~> 0.24)
       avm-eac_wordpress_base0 (~> 0.3, >= 0.3.2)
       avm-git (~> 0.25)
