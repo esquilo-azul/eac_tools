@@ -24,13 +24,6 @@ PATH
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
 
 PATH
-  remote: sub/avm-eac_generic_base0
-  specs:
-    avm-eac_generic_base0 (0.16.2)
-      avm (~> 0.105, >= 0.105.1)
-      eac_ruby_utils (~> 0.136, >= 0.136.1)
-
-PATH
   remote: sub/avm-eac_ruby_base1
   specs:
     avm-eac_ruby_base1 (0.45.3)
@@ -102,6 +95,9 @@ GEM
       eac_ruby_base1 (~> 0.1, >= 0.1.2)
       os (~> 1.1, >= 1.1.4)
       rouge (~> 3.30)
+    avm-eac_generic_base0 (0.16.2)
+      avm (~> 0.105, >= 0.105.1)
+      eac_ruby_utils (~> 0.136, >= 0.136.1)
     avm-eac_github_base0 (0.4.1)
       avm (~> 0.98, >= 0.98.5)
       avm-git (~> 0.21, >= 0.21.2)
@@ -369,7 +365,6 @@ PLATFORMS
 
 DEPENDENCIES
   avm!
-  avm-eac_generic_base0!
   avm-eac_ruby_base1!
   eac_ruby_gem_support (~> 0.16)
   eac_ruby_utils!
